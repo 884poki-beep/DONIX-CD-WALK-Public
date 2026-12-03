@@ -16,7 +16,7 @@ DONIX CD WALKは、ポータブルCDプレイヤーの操作感とCDコレクシ
 8cm CD専用の棚表示に対応しています。縦・横の表示切り替えも楽しめます。
 
 ### CDプレイヤー画面
-![CDプレイヤー画面](images/screenshot-player-pink.png)
+![CDプレイヤー画面](images/screenshot-player-pink.png.png)
 
 リアルなCDプレイヤー画面で再生できます。  
 本体カラー変更、8cm CD盤面カラー変更、リピート・ランダム再生にも対応しています。
