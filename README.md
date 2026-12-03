@@ -3,7 +3,23 @@
 **CDを集める楽しさ、聴く楽しさを、スマートフォンで。**
 
 DONIX CD WALKは、ポータブルCDプレイヤーの操作感とCDコレクションを楽しめるAndroid向け音楽プレイヤーです。端末内の音楽ファイルを取り込んで、自分だけのCD棚を作れます。
+## 主な画面紹介
 
+### 12cm CD棚
+![12cm CD棚](images/screenshot-12cm.png)
+
+12cm CDを棚に並べて、コレクション感覚で管理できます。
+
+### 8cm CD棚
+![8cm CD棚](images/screenshot-8cm.png)
+
+8cm CD専用の棚表示に対応しています。縦・横の表示切り替えも楽しめます。
+
+### CDプレイヤー画面
+![CDプレイヤー画面](images/screenshot-player-pink.png)
+
+リアルなCDプレイヤー画面で再生できます。  
+本体カラー変更、8cm CD盤面カラー変更、リピート・ランダム再生にも対応しています。
 ## ダウンロード / Download
 
 [公開版APK — GitHub Releases](https://github.com/884poki-beep/DONIX-CD-WALK-Public/releases)
