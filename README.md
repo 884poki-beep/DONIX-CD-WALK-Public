@@ -1,2 +1,48 @@
-# DONIX-CD-WALK-Public
-リアルなCDプレイヤーと8cm・12cm CDコレクションを楽しめるAndroid音楽プレイヤー。
+# DONIX CD WALK
+
+**CDを集める楽しさ、聴く楽しさを、スマートフォンで。**
+
+DONIX CD WALKは、ポータブルCDプレイヤーの操作感とCDコレクションを楽しめるAndroid向け音楽プレイヤーです。端末内の音楽ファイルを取り込んで、自分だけのCD棚を作れます。
+
+## ダウンロード / Download
+
+[公開版APK — GitHub Releases](https://github.com/884poki-beep/DONIX-CD-WALK-Public/releases)
+
+正式公開版 v1.1.0 の配布先です。リリースが表示されない場合は、APKの公開準備中です。
+
+## 主な機能
+
+- 8cm・12cm CD専用のコレクション棚
+- 8cm CDジャケットの個別縦・横表示
+- リアルなCDプレイヤー、回転するディスク、フタの開閉
+- プレイヤー本体の10色切り替え
+- 8cm CD盤面の色変更・ジャケットからの自動設定
+- ジャケット画像のキャッシュによる棚表示の軽量化
+- 連続再生、全曲リピート、1曲リピート、ランダム再生、シーク操作
+- 楽曲情報・ジャケット・歌詞の編集
+- DONIX MUSIC関連アーティストへのリンク（起動時は折りたたみ）
+
+## インストール方法
+
+1. Android端末でReleasesを開き、公開版の `.apk` ファイルをダウンロードします。
+2. ファイルを開きます。必要な場合は、ダウンロード元のアプリに「不明なアプリのインストール」を許可します。
+3. インストール後、端末内の音楽ファイルを取り込んで利用してください。
+4. 更新時は、同じ署名のAPKを使い、原則としてアンインストールせずに上書き更新してください。更新前に大切なデータをバックアップすることを推奨します。
+
+## 注意事項
+
+- 本アプリはAndroid向けの個人開発アプリです。すべての端末での動作を保証するものではありません。
+- ご自身が利用権限を持つ音楽・画像ファイルを使用してください。
+- APKはこの公式配布ページから入手してください。
+- 本リポジトリはアプリ配布・案内用です。ソースコードのオープンソース公開を意味するものではありません。
+
+## DONIX MUSIC / dongurikobo
+
+- **poki** — [Apple Music](https://music.apple.com/jp/artist/poki/1694884736) / [Spotify](https://open.spotify.com/artist/39FwSlEAMeSl1xccRqU37n)
+- **mochi** — [Apple Music](https://music.apple.com/jp/artist/mochi/1414839803) / [Spotify](https://open.spotify.com/artist/73gjp1iYajnD9UqNMbGRVS)
+
+制作：dongurikobo
+
+## お問い合わせ・不具合報告
+
+[Issues](https://github.com/884poki-beep/DONIX-CD-WALK-Public/issues) が利用できる場合は、端末名・Androidバージョン・アプリのバージョン・症状を添えてお知らせください。個人情報や音楽ファイルは投稿しないでください。
