@@ -5,13 +5,13 @@
 DONIX CD WALKは、ポータブルCDプレイヤーの操作感とCDコレクションを楽しめるAndroid向け音楽プレイヤーです。端末内の音楽ファイルを取り込んで、自分だけのCD棚を作れます。
 ## ダウンロード / Download
 
-[![Android APK ダウンロード](https://img.shields.io/badge/Android-APK%20Download-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/884poki-beep/DONIX-CD-WALK-Public/releases/latest)
+[![Android APK ダウンロード](https://img.shields.io/badge/Android-APK%20Download-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/884poki-beep/DONIX-CD-WALK-Public/releases/download/v1.1.0/DONIX-CD-WALK-v1.1.0.apk)
 
 **DONIX CD WALK v1.1.0（Android）**
 
 [リリース一覧・ダウンロード](https://github.com/884poki-beep/DONIX-CD-WALK-Public/releases)
 
-公開版APKはReleasesに掲載します。リリースがまだない場合は配布準備中です。
+上のボタンを押すと、APKファイルを直接ダウンロードできます（約11.4 MB）。
 
 ## 主な画面紹介
 
@@ -44,7 +44,7 @@ DONIX CD WALKは、ポータブルCDプレイヤーの操作感とCDコレクシ
 
 ## インストール方法
 
-1. Android端末でReleasesを開き、公開版の `.apk` ファイルをダウンロードします。
+1. Android端末で上のダウンロードボタンを押し、公開版の `.apk` ファイルをダウンロードします。
 2. ファイルを開きます。必要な場合は、ダウンロード元のアプリに「不明なアプリのインストール」を許可します。
 3. インストール後、端末内の音楽ファイルを取り込んで利用してください。
 4. 更新時は、同じ署名のAPKを使い、原則としてアンインストールせずに上書き更新してください。更新前に大切なデータをバックアップすることを推奨します。
