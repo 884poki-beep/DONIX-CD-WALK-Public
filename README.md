@@ -66,3 +66,16 @@ DONIX CD WALKは、ポータブルCDプレイヤーの操作感とCDコレクシ
 ## お問い合わせ・不具合報告
 
 [Issues](https://github.com/884poki-beep/DONIX-CD-WALK-Public/issues) が利用できる場合は、端末名・Androidバージョン・アプリのバージョン・症状を添えてお知らせください。個人情報や音楽ファイルは投稿しないでください。
+
+## 安全性・プライバシー・サポート
+
+- [プライバシーについて](PRIVACY.md)
+- [Androidの使用権限](PERMISSIONS.md)
+- [セキュリティ報告](SECURITY.md)
+- [更新履歴](CHANGELOG.md)
+
+公式配布APK：[v1.1.0](https://github.com/884poki-beep/DONIX-CD-WALK-Public/releases/download/v1.1.0/DONIX-CD-WALK-v1.1.0.apk)。Androidでは提供元不明のアプリの確認が表示される場合があります。公式配布元と警告内容を確認し、必要な場合のみインストールを許可してください。安全性を保証するものではありません。更新時は同じ署名のAPKで上書きし、事前に大切なデータをバックアップしてください。
+
+開発：dongurikobo / poki
+
+[X (@pokiposty)](https://x.com/pokiposty) ・ [不具合報告・機能要望](https://github.com/884poki-beep/DONIX-CD-WALK-Public/issues)（個人情報や私的なファイルは投稿しないでください）
